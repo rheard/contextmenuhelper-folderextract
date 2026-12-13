@@ -26,15 +26,3 @@ python -m contextmenuhelper register
  * A shortcut to a folder gets the menu too, since Explorer shows a shortcut the menu of what it points to,
     and extracting it extracts that folder, into the folder that's holding it, not the one the shortcut is in.
  * If anything can't be moved, it stays where it was, and so does its folder.
-
-## Development
-
-With [contextmenuhelper](https://github.com/rheard/contextmenuhelper) checked out beside this folder:
-
-```bash
-uv venv
-.venv\Scripts\activate
-uv pip install -e ..\contextmenuhelper -e .[test]
-python -m pytest
-python -m ruff check .
-```
